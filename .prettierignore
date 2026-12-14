@@ -1,0 +1,6 @@
+build
+coverage
+node_modules
+package-lock.json
+overrides/app/static
+overrides/app/theme/palette.json

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.ico binary
+*.png binary
+*.jpg binary
+
+# Copies of SharedUI's brand files: collapsed in GitHub's diffs.
+overrides/app/theme/palette.json linguist-generated=true
+overrides/app/assets/svg/brand-logo.svg linguist-generated=true

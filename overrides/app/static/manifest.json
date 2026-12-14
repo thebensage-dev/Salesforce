@@ -1,0 +1,12 @@
+{
+  "name": "TheBensage Salesforce Store",
+  "short_name": "Salesforce Store",
+  "start_url": "/?homescreen=1",
+  "background_color": "#18191b",
+  "theme_color": "#18191b",
+  "display": "standalone",
+  "icons": [
+    {"src": "./img/global/app-icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./img/global/app-icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

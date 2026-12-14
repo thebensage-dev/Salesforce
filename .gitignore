@@ -1,0 +1,15 @@
+/node_modules/
+/build/
+/coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
